@@ -1,0 +1,15 @@
+
+# AIRCRAFT PARAMETERS
+
+wing_area_S: 16.2      # m²
+mass: 1080.0         # kg constant We could define a dynamic model of fuel for that (TBC)
+g: 9.81               # m/s² constant We could define a dynamic model for that (TBC)
+rho: 1.225             # kg/m³ constant We could define a dynamic model for that (TBC)
+
+Ixx: 1286.0            # kg.m²  TBC if fuel model added
+Iyy: 1902.0            # kg.m²  TBC if fuel model added
+Izz: 2978.0            # kg.m²  TBC if fuel model added
+
+Cl_alpha: 5.084        # /rad
+Cd0: 0.025
+Cy_beta: -0.98
